@@ -156,7 +156,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
    ```
 
 2. Update the `docker-compose.yml` file with your Docker Hub image names.
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
